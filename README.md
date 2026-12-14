@@ -152,8 +152,8 @@ ROPE_SOAK=1 python -m pytest tests/test_faults.py
 The conformance suite (`python conformance/harness.py`, also part of `pytest`) checks an implementation against the
 frozen wire format with the same scenarios that this package passes.
 
-**Other implementations:** [rope-rs](https://github.com/NULLZEIT-net/rope-rs) (Rust, early development: frame codec
-and source role) runs this suite in its CI (#33).
+**Other implementations:** [rope-rs](https://github.com/NULLZEIT-net/rope-rs) (Rust, version 0.1.0:
+every role, passes all 60 scenarios of this suite; maintained on demand) runs this suite in its CI (#33).
 
 ## Limitations
 
